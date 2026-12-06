@@ -1,0 +1,6 @@
+fastapi==0.110.3
+uvicorn[standard]
+requests
+gradio==4.28.3
+huggingface-hub==0.22.2
+python-dotenv
